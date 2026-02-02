@@ -1,6 +1,3 @@
-# DenseSeg
-
-```markdown
 # Dense-Seg: A Ground Segmentation Method For Dense Point Clouds Based On Triangular Node Representation
 
 **Status**: Code will be released upon paper acceptance.
@@ -40,4 +37,3 @@ Dense-Seg is a real-time ground segmentation method designed for high-resolution
 - PCL 1.8.0
 - Ubuntu 18.04
 - CPU: Intel i5-11400H or equivalent
-
