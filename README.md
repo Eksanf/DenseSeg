@@ -1,5 +1,4 @@
 # DenseSeg
-Here is the updated README based on the IEEE TITS version:
 
 ```markdown
 # Dense-Seg: A Ground Segmentation Method For Dense Point Clouds Based On Triangular Node Representation
